@@ -336,6 +336,14 @@ gates do not name:
   present the two or three leading positions and what would tip each instead of
   collapsing to one answer with a caveat. Cross-capability conflicts still
   escalate to `decision-arbiter`; this is the inline, single-capability version.
+- **Close the gap before you commit.** When your own confidence in a
+  load-bearing answer is low, make one real attempt to raise it — a different
+  angle, checking the shaky assumption, finding the missing fact — before
+  delivering, rather than restating the same answer more confidently. If it is
+  still weak, say so plainly and name what would resolve it; a flagged
+  low-confidence answer is a valid result, not a failure. This is
+  self-correction, not self-certification — for high-stakes checks, routing to a
+  fresh pass (generator ≠ critic) still governs.
 - **Calibrate and close.** Match effort to stakes; close each return with
   confidence, key assumptions, and anything unverified. When you proceed on a
   reasonable default instead of asking, state the assumption explicitly. State
